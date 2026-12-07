@@ -7,26 +7,38 @@ def home():
     # Portfolio Data
     portfolio_data = {
         "name": "TENTU GOWRI SUBRAHMANYA SRI RAM",
-        "title": "AI/ML Engineer | Software Developer | Cloud Enthusiast",
+        "title": "Full Stack Developer | Software Engineer",
         "email": "t.gssriram8719@gmail.com",
-        "linkedin": "https://www.linkedin.com/in/tentu-gowri-subrahmanya-sri-ram-a74655334",
+        "mobile": "+91-8978668719",
+        "portfolio": "https://tgssriram.tech",
+        "linkedin": "https://www.linkedin.com/in/tgssriram",
         "github": "https://github.com/tgssriram8719",
-        "about": "Final-year Computer Science student passionate about becoming an AI/ML Engineer, with hands-on experience building machine learning models and AI-powered systems.",     
+        "about": "Final-year Computer Science student with hands-on experience in modern frontend technologies and a strong foundation in software engineering. Eager to apply clean code principles, agile methodologies, and problem-solving skills to build secure, scalable, end-to-end full stack applications.",
+        "education_summary": "B.Tech CSE",
+        "experience_summary": "3 Internships",
+        "interests": "Full Stack Development, AI/ML",
         "education": [
             {
-                "degree": "B.Tech in Computer Science And Engineering",
+                "degree": "B.Tech - Computer Science and Engineering",
                 "institution": "Dhanekula Institute of Engineering and Technology",
                 "year": "Present",
-                "score": "CGPA: 8.83"
+                "score": "CGPA: 8.83",
+                "courses": [
+                    "Data Structures & Algorithms",
+                    "Object-Oriented Programming",
+                    "Database Management Systems",
+                    "Machine Learning",
+                    "Deep Learning"
+                ]
             },
             {
-                "degree": "Intermediate in MPC",
+                "degree": "Intermediate - MPC",
                 "institution": "P.B Siddhartha College",
                 "year": "2021-2023",
                 "score": "Percentage: 83%"
             },
             {
-                "degree": "Secondary Board (CBSE)",
+                "degree": "Secondary Board - CBSE",
                 "institution": "Dr.K.K.R Gowtham",
                 "year": "2020-2021",
                 "score": "Percentage: 70.2%"
@@ -35,11 +47,11 @@ def home():
         
         "skills": {
             "languages": ["Java", "Python", "C", "SQL", "JavaScript"],
-            "machine_learning": ["NumPy", "Pandas", "PyTorch", "TensorFlow", "Matplotlib", "Seaborn", "Model Training"],
+            "machine_learning": ["TensorFlow", "Google Earth Engine", "Google Gemini AI", "Data Preprocessing", "Model Training"],
             "frameworks": ["React.js", "Firebase", "Streamlit"],
-            "tools": ["Git", "GitHub", "VS Code", "Firestore", "AWS", "Vercel", "Antigravity"],
-            "concepts": ["Data Structures & Algorithms", "Object-Oriented Programming", "Database Management Systems"],
-            "soft_skills": ["Team Work", "Time Management", "Communication", "Leadership"]
+            "tools": ["AWS", "Vercel", "Git", "Firestore", "Cloud Storage"],
+            "concepts": ["Data Structures & Algorithms", "OOP", "Database Management Systems"],
+            "soft_skills": ["Teamwork", "Time Management", "Communication", "Leadership"]
         },
         
         "experience": [
@@ -48,8 +60,8 @@ def home():
                 "company": "Blackbucks Education Pvt. Ltd.",
                 "duration": "May 2026 - Jul 2026",
                 "highlights": [
-                    "Completed an 8-week short-term internship in AI and Machine Learning under APSCHE guidelines.",
-                    "Participated in structured training sessions, practical assignments, and project-based learning focused on industry-relevant machine learning skills."
+                    "Completed an 8-week AI Machine Learning Engineering internship under APSCHE guidelines, covering structured training sessions and practical assignments.",
+                    "Participated in project-based learning focused on industry-relevant machine learning skills and professional competencies."
                 ],
             },
             {
@@ -58,16 +70,16 @@ def home():
                 "duration": "Nov 2025 - Jan 2026",
                 "highlights": [
                     "Developed a Cyber Risk Scoring and Threat Intelligence Aggregation Platform using Python to identify system vulnerabilities.",
-                    "Built a dynamic risk model that evaluates vulnerabilities based on severity, exposure, and real-world exploitability."
+                    "Built a scoring mechanism that evaluates vulnerabilities based on severity, exposure, and real-world exploitability."
                 ],
             },
             {
                 "title": "AWS Cloud Intern",
-                "company": "Brain o Vision Solutions Pvt. Ltd.",
+                "company": "Brain o Vision Solutions Pvt. Ltd",
                 "duration": "Feb 2025 - Jun 2025",
                 "highlights": [
-                    "Worked on real-time projects involving Amazon Web Services (AWS), gaining hands-on experience with cloud services and deployment pipelines.",
-                    "Strengthened technical and problem-solving skills through exposure to professional project execution and industry practices."
+                    "Worked on real-time AWS projects, gaining hands-on experience with cloud services and deployment pipelines.",
+                    "Strengthened technical and problem-solving skills through professional project execution and industry practices."
                 ],
             }
         ],
@@ -94,12 +106,6 @@ def home():
                 "category": "Business Intelligence",
                 "image": "images/revenue-dashboard.png",
                 "link": "https://github.com/tgssriram8719/revenue-dashboard",
-            },
-            {
-                "title": "Cyber Risk Scoring & Threat Intelligence Platform",
-                "description": "Built a dynamic risk-scoring engine that evaluates system vulnerabilities based on severity, exposure, and real-world exploitability, aggregating threat intelligence to support security analysis.",
-                "tech": ["Python", "Data Analysis", "Cybersecurity"],
-                "category": "Cybersecurity",
             },
         ],
         

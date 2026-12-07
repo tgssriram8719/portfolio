@@ -41,6 +41,10 @@
                 <div class="hero-links">
                     <a href="mailto:{{ data.email }}">{{ data.email }}</a>
                     <span class="separator">/</span>
+                    <a href="tel:{{ data.mobile }}">{{ data.mobile }}</a>
+                    <span class="separator">/</span>
+                    <a href="{{ data.portfolio }}" target="_blank" rel="noopener">Portfolio</a>
+                    <span class="separator">/</span>
                     <a href="{{ data.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
                     <span class="separator">/</span>
                     <a href="{{ data.github }}" target="_blank" rel="noopener">GitHub</a>
@@ -57,10 +61,10 @@
                 <div class="about-text">
                     <p>{{ data.about }}</p>
                     <ul class="about-details">
-                        <li><strong>Education:</strong> B.Tech CSE</li>
+                        <li><strong>Education:</strong> {{ data.education_summary }}</li>
                         <li><strong>Location:</strong> India</li>
-                        <li><strong>Experience:</strong> AWS Cloud Intern</li>
-                        <li><strong>Interests:</strong> AI, Cloud, IoT</li>
+                        <li><strong>Experience:</strong> {{ data.experience_summary }}</li>
+                        <li><strong>Interests:</strong> {{ data.interests }}</li>
                     </ul>
                 </div>
                 <div class="about-education">
@@ -73,6 +77,9 @@
                         </div>
                         <p class="text-muted">{{ edu.institution }}</p>
                         <p class="text-small">{{ edu.score }}</p>
+                        {% if edu.courses %}
+                        <p class="text-small">Relevant coursework: {{ edu.courses | join(', ') }}</p>
+                        {% endif %}
                     </div>
                     {% endfor %}
                 </div>
